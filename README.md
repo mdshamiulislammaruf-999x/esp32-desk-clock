@@ -1,3 +1,7 @@
+![Photo 1](assets/circuit_diagram.png)
+![Photo 2](assets/circuit_soldering_part.jpeg)
+![Photo 3](assets/frontpart.jpeg)
+![Photo 4](assets/web_portal.png)
 # ESP32 Smart Desk Clock (PlatformIO)
 
 I built this desk clock on an **ESP32 DevKit V1** using **VS Code + PlatformIO** because I wanted a clean, flicker-free 4-digit clock on my desk that still has useful everyday features—NTP time sync, live temperature from OpenWeatherMap, 3 alarms, a 10-minute countdown timer, and a simple web portal to tweak settings without reflashing.
